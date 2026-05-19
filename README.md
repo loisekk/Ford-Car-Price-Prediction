@@ -33,7 +33,7 @@ This project goes beyond a standard Jupyter notebook. It's a **complete data sci
 The ML model (Random Forest Regressor, R² = 0.91) is deployed inside a sleek Streamlit app with a dark automotive aesthetic, 3D exploratory charts, live gauge meters, and head-to-head model comparisons.
 
 ---
-![Ford Price Intelligence Demo](car price app.gif)
+![Ford Price Intelligence Demo](car_price_app.gif)
 ## ✨ App Features
 
 | Feature | Description |

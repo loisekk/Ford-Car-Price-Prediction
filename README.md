@@ -208,5 +208,5 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 <div align="center">
-<sub>Built with 🏎️ and way too much Plotly · Ford Price Intelligence · 2025</sub>
+<sub>Built with 🏎️  and way too much Plotly · Ford Price Intelligence · 2026</sub>
 </div>

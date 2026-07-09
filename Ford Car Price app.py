@@ -330,7 +330,7 @@ hr { border-color: var(--border) !important; }
 def load_model():
     import os
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-    model = joblib.load(os.path.join(BASE_DIR, "Random Forest_Heart_Prediction.pkl"))
+    model = joblib.load(os.path.join(BASE_DIR, "Random_Forest_Heart_Prediction.pkl"))
     with open(os.path.join(BASE_DIR, "columns.pkl"), "rb") as f:
         columns = pickle.load(f)
     return model, columns

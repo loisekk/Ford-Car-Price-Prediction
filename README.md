@@ -31,9 +31,7 @@
 This project goes beyond a standard Jupyter notebook. It's a **complete data science product** — from raw CSV to a production-style interactive dashboard — built around predicting the market price of Ford used cars in the UK.
 
 The ML model (Random Forest Regressor, R² = 0.91) is deployed inside a sleek Streamlit app with a dark automotive aesthetic, 3D exploratory charts, live gauge meters, and head-to-head model comparisons.
-
 ---
-
 ![Ford Price Intelligence Demo](assets/car_price_app.gif)
 ## ✨ App Features
 
@@ -50,19 +48,7 @@ The ML model (Random Forest Regressor, R² = 0.91) is deployed inside a sleek St
 
 ---
 
-## 🗂️ Project Structure
 
-```
-Ford-Car-Price-Prediction/
-│
-├── 📓 ford-car-price-prediction.ipynb     # Full EDA + modelling notebook
-├── 🚀 app.py                              # Premium Streamlit dashboard
-├── 📊 ford.xls                            # Dataset (17,966 Ford vehicles)
-├── 🤖 Random_Forest_Heart_Prediction.pkl  # Trained Random Forest model
-├── 📐 columns.pkl                         # Encoded feature column names
-├── ⚖️  scaler.pkl                         # StandardScaler (numerical features)
-└── 📄 README.md
-```
 
 ---
 
